@@ -1,0 +1,1 @@
+Enrichments sind lokal definierte Felder für Dokumente. 
